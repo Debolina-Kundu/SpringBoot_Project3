@@ -1,0 +1,34 @@
+1. Description:
+
+Parameter 0 of method authManager in spring.project.SpringBoot.security.SecurityConfig required a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' in your configuration.
+
+Solution:
+
+We need to implements UserDetailsService in service layer.
+
+2. Description:
+
+Parameter 0 of method authManager in spring.project.SpringBoot.security.SecurityConfig required a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' that could not be found.
+
+The injection point has the following annotations:
+        - @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' in your configuration.
+
+3. Unique constrait error in authorities due to @Coloumn(Unique=true) 
+
+Solution:
+Remove @Coloumn(Unique=true) 
+
+4. Getting error to print the list of the all Users
+
+Solution:
+Need maintain the sequesnce of Parameter in AccountviewDTO

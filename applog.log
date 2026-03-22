@@ -1,0 +1,1011 @@
+2025-03-23 14:17:22,737 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 13896 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 14:17:23,061 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 14:17:38,551 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 14:17:39,054 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 408 ms. Found 1 JPA repository interfaces.
+2025-03-23 14:17:45,375 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 14:17:45,539 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 14:17:45,673 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 14:17:47,317 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 14:17:47,457 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 23417 ms
+2025-03-23 14:17:49,894 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 14:17:52,498 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 14:17:52,665 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 14:17:52,786 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 14:18:03,606 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 14:18:04,425 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 14:18:07,383 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 14:18:08,768 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 14:18:23,248 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 14:18:23,398 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 14:18:31,476 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 14:18:47,158 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 14:18:48,582 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@771b2b5b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1aa64998, org.springframework.security.web.context.SecurityContextHolderFilter@72b689f6, org.springframework.security.web.header.HeaderWriterFilter@6b578779, org.springframework.security.web.authentication.logout.LogoutFilter@30623109, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@18bab95b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4557723a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5f63a6f2, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@571b4bf6, org.springframework.security.web.session.SessionManagementFilter@64e680c5, org.springframework.security.web.access.ExceptionTranslationFilter@46c92d27, org.springframework.security.web.access.intercept.AuthorizationFilter@534c3b9d]
+2025-03-23 14:18:52,147 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 14:18:52,343 [INFO] spring.project.SpringBoot.Application [main] Started Application in 94.037 seconds (process running for 97.674)
+2025-03-23 14:20:17,739 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 14:20:17,854 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Initializing Servlet 'dispatcherServlet'
+2025-03-23 14:20:17,943 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Completed initialization in 0 ms
+2025-03-23 14:20:18,284 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/index.html
+2025-03-23 14:20:18,372 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:18,467 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/index.html
+2025-03-23 14:20:19,484 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 14:20:19,499 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:19,531 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/index.css
+2025-03-23 14:20:19,515 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 14:20:19,531 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 14:20:19,773 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:19,690 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 14:20:19,546 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 14:20:19,899 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/index.css
+2025-03-23 14:20:19,934 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:19,859 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:19,934 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:20,175 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 14:20:20,208 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 14:20:20,390 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 14:20:22,207 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /v3/api-docs/swagger-config
+2025-03-23 14:20:22,215 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /swagger-ui/favicon-32x32.png
+2025-03-23 14:20:22,223 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:22,223 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:22,284 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /swagger-ui/favicon-32x32.png
+2025-03-23 14:20:22,281 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /v3/api-docs/swagger-config
+2025-03-23 14:20:22,792 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /v3/api-docs
+2025-03-23 14:20:22,801 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:20:22,841 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /v3/api-docs
+2025-03-23 14:20:25,705 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-2] Init duration for springdoc-openapi is: 2285 ms
+2025-03-23 14:23:33,685 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing POST /api/v1/auth/token
+2025-03-23 14:23:33,743 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:23:33,789 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured POST /api/v1/auth/token
+2025-03-23 14:23:37,081 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-6] Authenticated user
+2025-03-23 14:25:08,131 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing POST /api/v1/auth/users/add
+2025-03-23 14:25:08,138 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:25:08,187 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured POST /api/v1/auth/users/add
+2025-03-23 14:25:09,184 [WARN] org.hibernate.engine.jdbc.spi.SqlExceptionHelper [http-nio-9091-exec-10] SQL Error: 23505, SQLState: 23505
+2025-03-23 14:25:09,250 [ERROR] org.hibernate.engine.jdbc.spi.SqlExceptionHelper [http-nio-9091-exec-10] Unique index or primary key violation: "PUBLIC.UK_6GS0U57355KD7ECJ7ALSFNDRT_INDEX_E ON PUBLIC.ACCOUNT(AUTHORITIES NULLS FIRST) VALUES ( /* 1 */ 'USER' )"; SQL statement:
+insert into account (address, age, authorities, created_at, date_of_birth, email, firstname, gender, lastname, password, phone, updated_at, id) values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) [23505-214]
+2025-03-23 14:25:09,357 [INFO] org.hibernate.engine.jdbc.batch.internal.AbstractBatchImpl [http-nio-9091-exec-10] HHH000010: On release of batch it still contained JDBC statements
+2025-03-23 14:26:15,826 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /db-console
+2025-03-23 14:26:15,834 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:16,035 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /db-console
+2025-03-23 14:26:16,179 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/
+2025-03-23 14:26:16,198 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:16,235 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/
+2025-03-23 14:26:17,334 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /db-console/stylesheet.css
+2025-03-23 14:26:17,584 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:17,677 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /db-console/stylesheet.css
+2025-03-23 14:26:18,176 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /db-console/login.jsp?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:18,209 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:18,265 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /db-console/login.jsp?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:18,566 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /db-console/background.gif
+2025-03-23 14:26:18,580 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:18,702 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /db-console/background.gif
+2025-03-23 14:26:18,990 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /favicon.ico
+2025-03-23 14:26:19,115 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:19,220 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /favicon.ico
+2025-03-23 14:26:19,406 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /error
+2025-03-23 14:26:19,467 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /error
+2025-03-23 14:26:19,730 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:24,095 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing POST /db-console/login.do?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,098 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:24,169 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured POST /db-console/login.do?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,473 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /db-console/header.jsp?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,483 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:24,483 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /db-console/tables.do?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,511 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /db-console/header.jsp?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,535 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:24,584 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /db-console/help.jsp?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,568 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/query.jsp?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,686 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:24,686 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:24,710 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/query.jsp?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,702 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /db-console/tables.do?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:24,822 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /db-console/help.jsp?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:25,100 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /db-console/icon_disconnect.gif
+2025-03-23 14:26:25,178 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /db-console/icon_run.gif
+2025-03-23 14:26:25,192 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /db-console/icon_rollback.gif
+2025-03-23 14:26:25,102 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:25,200 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:25,200 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:25,349 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /db-console/icon_run.gif
+2025-03-23 14:26:25,431 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /db-console/icon_line.gif
+2025-03-23 14:26:25,431 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:25,447 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /db-console/icon_disconnect.gif
+2025-03-23 14:26:25,439 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /db-console/icon_line.gif
+2025-03-23 14:26:25,505 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /db-console/icon_refresh.gif
+2025-03-23 14:26:25,466 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /db-console/icon_rollback.gif
+2025-03-23 14:26:25,768 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:25,870 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /db-console/icon_refresh.gif
+2025-03-23 14:26:25,744 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /db-console/icon_commit.gif
+2025-03-23 14:26:25,932 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:25,961 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /db-console/icon_commit.gif
+2025-03-23 14:26:26,081 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /db-console/icon_help.gif
+2025-03-23 14:26:26,101 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /db-console/icon_stop.gif
+2025-03-23 14:26:26,101 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/icon_history.gif
+2025-03-23 14:26:26,111 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /db-console/icon_run_selected.gif
+2025-03-23 14:26:26,215 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:26,298 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:26,215 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:26,278 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:26,314 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /db-console/icon_stop.gif
+2025-03-23 14:26:26,365 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/icon_history.gif
+2025-03-23 14:26:26,389 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /db-console/icon_run_selected.gif
+2025-03-23 14:26:26,526 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /db-console/icon_help.gif
+2025-03-23 14:26:26,610 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /db-console/tree.js
+2025-03-23 14:26:26,610 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:26,695 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /db-console/tree.js
+2025-03-23 14:26:26,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /db-console/tree_minus.gif
+2025-03-23 14:26:26,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /db-console/tree_database.gif
+2025-03-23 14:26:26,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /db-console/tree_table.gif
+2025-03-23 14:26:26,910 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:26,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/tree_column.gif
+2025-03-23 14:26:27,061 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,069 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/tree_column.gif
+2025-03-23 14:26:26,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /db-console/tree_empty.gif
+2025-03-23 14:26:26,858 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /db-console/tree_plus.gif
+2025-03-23 14:26:26,881 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:26,918 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,099 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,153 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /db-console/tree_minus.gif
+2025-03-23 14:26:27,061 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /db-console/tree_database.gif
+2025-03-23 14:26:27,099 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,153 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /db-console/tree_table.gif
+2025-03-23 14:26:27,180 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /db-console/tree_empty.gif
+2025-03-23 14:26:27,279 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /db-console/tree_plus.gif
+2025-03-23 14:26:27,347 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /db-console/tree_folder.gif
+2025-03-23 14:26:27,379 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /db-console/tree_sequences.gif
+2025-03-23 14:26:27,379 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /db-console/tree_users.gif
+2025-03-23 14:26:27,420 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,379 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /db-console/tree_info.gif
+2025-03-23 14:26:27,399 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /db-console/tree_type.gif
+2025-03-23 14:26:27,410 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,397 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/tree_index_az.gif
+2025-03-23 14:26:27,420 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,484 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,460 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /db-console/tree_sequences.gif
+2025-03-23 14:26:27,484 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,638 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/tree_index_az.gif
+2025-03-23 14:26:27,516 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /db-console/tree_folder.gif
+2025-03-23 14:26:27,436 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,532 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /db-console/tree_users.gif
+2025-03-23 14:26:27,532 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /db-console/tree_type.gif
+2025-03-23 14:26:27,712 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /db-console/tree_info.gif
+2025-03-23 14:26:27,862 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /db-console/tree_view.gif
+2025-03-23 14:26:27,866 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /db-console/tree_index.gif
+2025-03-23 14:26:27,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /db-console/tree_sequence.gif
+2025-03-23 14:26:27,934 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,946 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /db-console/tree_sequence.gif
+2025-03-23 14:26:27,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /db-console/tree_user.gif
+2025-03-23 14:26:27,957 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,990 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /db-console/tree_user.gif
+2025-03-23 14:26:27,895 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:27,884 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /db-console/tree_view.gif
+2025-03-23 14:26:28,047 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /db-console/tree_index.gif
+2025-03-23 14:26:29,810 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing POST /db-console/query.do?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:29,810 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:29,861 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured POST /db-console/query.do?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:26:30,273 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /db-console/stylesheet.css
+2025-03-23 14:26:30,292 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:30,540 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /db-console/table.js
+2025-03-23 14:26:30,581 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /db-console/stylesheet.css
+2025-03-23 14:26:30,558 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:26:30,741 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /db-console/table.js
+2025-03-23 14:32:44,708 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 2732 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 14:32:44,804 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 14:33:01,252 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 14:33:01,908 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 398 ms. Found 1 JPA repository interfaces.
+2025-03-23 14:33:12,249 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 14:33:12,603 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 14:33:12,604 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 14:33:14,774 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 14:33:15,183 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 29144 ms
+2025-03-23 14:33:18,471 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 14:33:21,677 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 14:33:21,976 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 14:33:22,199 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 14:33:27,707 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 14:33:32,704 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 14:33:34,439 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 14:33:35,397 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 14:33:41,154 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 14:33:41,480 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 14:33:49,851 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 14:34:02,102 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 14:34:03,231 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@70736b19, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@183e64a8, org.springframework.security.web.context.SecurityContextHolderFilter@6ccfce5a, org.springframework.security.web.header.HeaderWriterFilter@7859fc7, org.springframework.security.web.authentication.logout.LogoutFilter@5edd2170, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@50f65fe0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@14f03f2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1dcf5f38, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7a553110, org.springframework.security.web.session.SessionManagementFilter@147203c2, org.springframework.security.web.access.ExceptionTranslationFilter@36def543, org.springframework.security.web.access.intercept.AuthorizationFilter@40874f54]
+2025-03-23 14:34:08,400 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 14:34:08,548 [INFO] spring.project.SpringBoot.Application [main] Started Application in 89.058 seconds (process running for 94.384)
+2025-03-23 14:38:27,890 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 14:38:28,406 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-2] Initializing Servlet 'dispatcherServlet'
+2025-03-23 14:38:28,634 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-2] Completed initialization in 220 ms
+2025-03-23 14:38:29,226 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /swagger-ui/index.htmlUser
+2025-03-23 14:38:30,132 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:30,961 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /swagger-ui/index.htmlUser
+2025-03-23 14:38:31,408 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /error
+2025-03-23 14:38:31,630 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /error
+2025-03-23 14:38:32,707 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:43,211 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/index.html
+2025-03-23 14:38:43,217 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:43,293 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/index.html
+2025-03-23 14:38:43,610 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 14:38:43,647 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:43,659 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 14:38:43,665 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:43,662 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 14:38:43,693 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 14:38:43,683 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/index.css
+2025-03-23 14:38:43,780 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 14:38:43,795 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:43,719 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 14:38:43,796 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:43,867 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 14:38:43,997 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/index.css
+2025-03-23 14:38:43,859 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:44,231 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 14:38:45,431 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /v3/api-docs/swagger-config
+2025-03-23 14:38:45,498 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:45,582 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /v3/api-docs/swagger-config
+2025-03-23 14:38:46,000 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /v3/api-docs
+2025-03-23 14:38:46,105 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:38:46,179 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /v3/api-docs
+2025-03-23 14:38:49,824 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-1] Init duration for springdoc-openapi is: 3284 ms
+2025-03-23 14:39:26,174 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing POST /api/v1/auth/token
+2025-03-23 14:39:26,178 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:39:26,185 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured POST /api/v1/auth/token
+2025-03-23 14:39:27,992 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-8] Authenticated user
+2025-03-23 14:40:42,629 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing POST /api/v1/auth/users/add
+2025-03-23 14:40:42,632 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:40:42,636 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured POST /api/v1/auth/users/add
+2025-03-23 14:40:59,083 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing POST /db-console/login.do?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:40:59,090 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:40:59,174 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured POST /db-console/login.do?jsessionid=a7583fbaaacff579dfceef23d49c6bcb
+2025-03-23 14:40:59,856 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /db-console/stylesheet.css
+2025-03-23 14:40:59,900 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:40:59,955 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /db-console/stylesheet.css
+2025-03-23 14:41:00,380 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/login.jsp?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:00,484 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:00,552 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/login.jsp?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:00,935 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /db-console/background.gif
+2025-03-23 14:41:00,939 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:00,952 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /db-console/background.gif
+2025-03-23 14:41:06,914 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing POST /db-console/login.do?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:06,917 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:06,924 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured POST /db-console/login.do?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,134 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /db-console/header.jsp?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,182 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:07,186 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /db-console/tables.do?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,206 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /db-console/help.jsp?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,239 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /db-console/header.jsp?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,255 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /db-console/query.jsp?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,271 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:07,279 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:07,420 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /db-console/help.jsp?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,352 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:07,458 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /db-console/tables.do?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,488 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /db-console/query.jsp?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:07,741 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /db-console/icon_refresh.gif
+2025-03-23 14:41:07,773 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:07,752 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /db-console/icon_rollback.gif
+2025-03-23 14:41:07,765 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /db-console/icon_commit.gif
+2025-03-23 14:41:07,774 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/icon_stop.gif
+2025-03-23 14:41:07,849 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:07,971 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /db-console/icon_history.gif
+2025-03-23 14:41:08,063 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,152 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,004 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /db-console/icon_refresh.gif
+2025-03-23 14:41:08,372 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /db-console/icon_rollback.gif
+2025-03-23 14:41:08,467 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,500 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/icon_stop.gif
+2025-03-23 14:41:08,523 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /db-console/icon_commit.gif
+2025-03-23 14:41:08,572 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /db-console/icon_history.gif
+2025-03-23 14:41:08,757 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /db-console/icon_run_selected.gif
+2025-03-23 14:41:08,789 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,770 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /db-console/icon_run.gif
+2025-03-23 14:41:08,788 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /db-console/icon_disconnect.gif
+2025-03-23 14:41:08,801 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /db-console/icon_line.gif
+2025-03-23 14:41:08,808 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /db-console/icon_help.gif
+2025-03-23 14:41:08,839 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,820 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /db-console/tree.js
+2025-03-23 14:41:08,882 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /db-console/icon_run.gif
+2025-03-23 14:41:08,840 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,858 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,857 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,884 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:08,921 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /db-console/icon_run_selected.gif
+2025-03-23 14:41:08,965 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /db-console/icon_disconnect.gif
+2025-03-23 14:41:09,087 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /db-console/tree.js
+2025-03-23 14:41:09,053 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /db-console/icon_help.gif
+2025-03-23 14:41:09,008 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /db-console/icon_line.gif
+2025-03-23 14:41:09,369 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /db-console/tree_minus.gif
+2025-03-23 14:41:09,372 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /db-console/tree_database.gif
+2025-03-23 14:41:09,370 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/tree_plus.gif
+2025-03-23 14:41:09,377 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /db-console/tree_empty.gif
+2025-03-23 14:41:09,378 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /db-console/tree_table.gif
+2025-03-23 14:41:09,379 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /db-console/tree_column.gif
+2025-03-23 14:41:09,384 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,390 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,406 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /db-console/tree_database.gif
+2025-03-23 14:41:09,398 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,398 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,435 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /db-console/tree_minus.gif
+2025-03-23 14:41:09,400 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,586 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/tree_plus.gif
+2025-03-23 14:41:09,500 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /db-console/tree_table.gif
+2025-03-23 14:41:09,537 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,634 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /db-console/tree_column.gif
+2025-03-23 14:41:09,469 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /db-console/tree_empty.gif
+2025-03-23 14:41:09,741 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /db-console/tree_users.gif
+2025-03-23 14:41:09,750 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /db-console/tree_sequences.gif
+2025-03-23 14:41:09,766 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /db-console/tree_info.gif
+2025-03-23 14:41:09,735 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /db-console/tree_folder.gif
+2025-03-23 14:41:09,774 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /db-console/tree_type.gif
+2025-03-23 14:41:09,786 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,788 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,772 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /db-console/tree_index_az.gif
+2025-03-23 14:41:09,791 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,815 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,824 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,840 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /db-console/tree_users.gif
+2025-03-23 14:41:09,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /db-console/tree_sequences.gif
+2025-03-23 14:41:09,889 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:09,902 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /db-console/tree_folder.gif
+2025-03-23 14:41:09,949 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /db-console/tree_type.gif
+2025-03-23 14:41:09,953 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /db-console/tree_info.gif
+2025-03-23 14:41:10,001 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /db-console/tree_index_az.gif
+2025-03-23 14:41:10,065 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /db-console/tree_view.gif
+2025-03-23 14:41:10,068 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:10,066 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /db-console/tree_index.gif
+2025-03-23 14:41:10,079 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /db-console/tree_sequence.gif
+2025-03-23 14:41:10,134 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:10,140 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /db-console/tree_sequence.gif
+2025-03-23 14:41:10,072 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /db-console/tree_user.gif
+2025-03-23 14:41:10,090 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /db-console/tree_view.gif
+2025-03-23 14:41:10,090 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:10,187 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:10,319 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /db-console/tree_user.gif
+2025-03-23 14:41:10,300 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /db-console/tree_index.gif
+2025-03-23 14:41:11,865 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing POST /db-console/query.do?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:12,061 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:12,153 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured POST /db-console/query.do?jsessionid=9a5df2ff98571288f190d3920eb31de4
+2025-03-23 14:41:12,626 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /db-console/stylesheet.css
+2025-03-23 14:41:12,653 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /db-console/table.js
+2025-03-23 14:41:12,646 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:12,738 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:12,748 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /db-console/stylesheet.css
+2025-03-23 14:41:12,788 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /db-console/table.js
+2025-03-23 14:41:42,799 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /swagger-ui/index.html
+2025-03-23 14:41:42,804 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:42,883 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /swagger-ui/index.html
+2025-03-23 14:41:43,073 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 14:41:43,075 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:43,083 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 14:41:43,163 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /swagger-ui/index.css
+2025-03-23 14:41:43,166 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:43,183 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /swagger-ui/index.css
+2025-03-23 14:41:43,523 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 14:41:43,526 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:43,533 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 14:41:43,905 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 14:41:43,929 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 14:41:43,953 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:43,955 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:43,966 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 14:41:44,017 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 14:41:44,912 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /v3/api-docs/swagger-config
+2025-03-23 14:41:44,934 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:44,953 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /v3/api-docs/swagger-config
+2025-03-23 14:41:45,167 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /v3/api-docs
+2025-03-23 14:41:45,292 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:41:45,303 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /v3/api-docs
+2025-03-23 14:42:12,635 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing POST /api/v1/auth/token
+2025-03-23 14:42:12,639 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:42:12,661 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured POST /api/v1/auth/token
+2025-03-23 14:42:12,859 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-4] Authenticated user
+2025-03-23 14:43:21,175 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing POST /api/v1/auth/users/add
+2025-03-23 14:43:21,190 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 14:43:21,210 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured POST /api/v1/auth/users/add
+2025-03-23 14:43:21,243 [WARN] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver [http-nio-9091-exec-3] Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Invalid numeric value: Leading zeroes not allowed]
+2025-03-23 14:43:21,408 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing POST /error
+2025-03-23 14:43:21,779 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured POST /error
+2025-03-23 14:43:21,811 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:35:52,601 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 1912 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 16:35:52,711 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 16:36:04,592 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 16:36:05,184 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 317 ms. Found 1 JPA repository interfaces.
+2025-03-23 16:36:13,564 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 16:36:13,886 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 16:36:14,108 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 16:36:15,314 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 16:36:15,517 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 22298 ms
+2025-03-23 16:36:18,167 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 16:36:22,512 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 16:36:22,653 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 16:36:23,153 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 16:36:30,236 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 16:36:30,680 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 16:36:31,912 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 16:36:32,759 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 16:36:38,208 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 16:36:38,325 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 16:36:45,315 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 16:36:54,960 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 16:36:55,569 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@22d23c27, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2f1b8770, org.springframework.security.web.context.SecurityContextHolderFilter@21dbd651, org.springframework.security.web.header.HeaderWriterFilter@11df0bc7, org.springframework.security.web.authentication.logout.LogoutFilter@5c8859b4, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@24ffe853, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6a577564, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@b3cbc0e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@74fd5fb0, org.springframework.security.web.session.SessionManagementFilter@4557723a, org.springframework.security.web.access.ExceptionTranslationFilter@4349389d, org.springframework.security.web.access.intercept.AuthorizationFilter@67c1fc9b]
+2025-03-23 16:36:58,541 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 16:36:58,657 [INFO] spring.project.SpringBoot.Application [main] Started Application in 70.57 seconds (process running for 73.261)
+2025-03-23 16:37:54,257 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 16:37:54,272 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Initializing Servlet 'dispatcherServlet'
+2025-03-23 16:37:54,335 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Completed initialization in 9 ms
+2025-03-23 16:37:54,465 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/index.html
+2025-03-23 16:37:54,600 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:37:54,726 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/index.html
+2025-03-23 16:37:55,458 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:37:55,455 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/index.css
+2025-03-23 16:37:55,613 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:37:55,422 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 16:37:55,474 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:37:55,622 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:37:55,470 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:37:55,710 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:37:55,836 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:37:55,841 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/index.css
+2025-03-23 16:37:55,857 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:37:55,724 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:37:56,145 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:37:56,176 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:37:56,224 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 16:37:57,561 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /v3/api-docs/swagger-config
+2025-03-23 16:37:57,572 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:37:57,609 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /v3/api-docs/swagger-config
+2025-03-23 16:37:57,906 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /v3/api-docs
+2025-03-23 16:37:57,911 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:37:57,929 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /v3/api-docs
+2025-03-23 16:38:00,800 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-8] Init duration for springdoc-openapi is: 2185 ms
+2025-03-23 16:38:55,108 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing POST /api/v1/auth/token
+2025-03-23 16:38:55,120 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:38:55,176 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured POST /api/v1/auth/token
+2025-03-23 16:38:56,615 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-6] Authenticated user
+2025-03-23 16:39:24,306 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /api/v1/auth/users
+2025-03-23 16:39:24,321 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:52,464 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /swagger-ui/index.html
+2025-03-23 16:39:52,469 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:52,516 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /swagger-ui/index.html
+2025-03-23 16:39:53,669 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/index.css
+2025-03-23 16:39:53,651 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 16:39:53,685 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:39:53,702 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:39:53,731 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:39:53,918 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:53,903 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:53,920 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:53,947 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:39:53,902 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:53,966 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 16:39:54,011 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:39:53,948 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:54,198 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:39:54,054 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/index.css
+2025-03-23 16:39:55,319 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /v3/api-docs/swagger-config
+2025-03-23 16:39:55,328 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:55,334 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /v3/api-docs/swagger-config
+2025-03-23 16:39:55,565 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /v3/api-docs
+2025-03-23 16:39:55,567 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:39:55,619 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /v3/api-docs
+2025-03-23 16:40:13,858 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing POST /api/v1/auth/token
+2025-03-23 16:40:13,862 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:40:13,864 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured POST /api/v1/auth/token
+2025-03-23 16:40:14,133 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-10] Authenticated user
+2025-03-23 16:40:37,369 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /api/v1/auth/users
+2025-03-23 16:40:37,373 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:41:32,711 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 13276 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 16:41:33,076 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 16:41:46,919 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 16:41:47,769 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 642 ms. Found 1 JPA repository interfaces.
+2025-03-23 16:41:53,850 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 16:41:54,031 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 16:41:54,201 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 16:41:55,255 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 16:41:55,340 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 21434 ms
+2025-03-23 16:41:56,691 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 16:41:59,985 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 16:42:00,024 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 16:42:00,109 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 16:42:02,157 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 16:42:04,398 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 16:42:04,916 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 16:42:05,295 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 16:42:07,919 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 16:42:07,970 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 16:42:12,716 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 16:42:23,399 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 16:42:23,892 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@18bab95b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@70e07ef8, org.springframework.security.web.context.SecurityContextHolderFilter@1dcf5f38, org.springframework.security.web.header.HeaderWriterFilter@46c92d27, org.springframework.security.web.authentication.logout.LogoutFilter@c6a1be2, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@2044f708, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@72b689f6, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@35b70f9d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@771b2b5b, org.springframework.security.web.session.SessionManagementFilter@235b4aea, org.springframework.security.web.access.ExceptionTranslationFilter@2b0d6bf2, org.springframework.security.web.access.intercept.AuthorizationFilter@1134a934]
+2025-03-23 16:42:26,990 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 16:42:27,083 [INFO] spring.project.SpringBoot.Application [main] Started Application in 65.645 seconds (process running for 71.145)
+2025-03-23 16:42:45,700 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 16:42:45,752 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Initializing Servlet 'dispatcherServlet'
+2025-03-23 16:42:45,771 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Completed initialization in 3 ms
+2025-03-23 16:42:45,904 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/index.html
+2025-03-23 16:42:45,985 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:42:46,081 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/index.html
+2025-03-23 16:42:46,437 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/index.css
+2025-03-23 16:42:46,433 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 16:42:46,454 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:42:46,459 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:42:46,470 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:42:46,523 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:42:46,588 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:42:46,659 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:42:46,742 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:42:46,833 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:42:46,933 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/index.css
+2025-03-23 16:42:46,963 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:42:46,947 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:42:47,025 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 16:42:46,949 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:42:47,786 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /v3/api-docs/swagger-config
+2025-03-23 16:42:47,857 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:42:48,271 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /v3/api-docs/swagger-config
+2025-03-23 16:42:48,423 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /v3/api-docs
+2025-03-23 16:42:48,429 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:42:48,488 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /v3/api-docs
+2025-03-23 16:42:50,021 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-9] Init duration for springdoc-openapi is: 1463 ms
+2025-03-23 16:43:19,411 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing POST /api/v1/auth/token
+2025-03-23 16:43:19,419 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:43:19,454 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured POST /api/v1/auth/token
+2025-03-23 16:43:21,160 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-3] Authenticated user
+2025-03-23 16:43:44,921 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /api/v1/auth/users
+2025-03-23 16:43:44,930 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:38,499 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /swagger-ui/index.html
+2025-03-23 16:44:38,510 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:38,691 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /swagger-ui/index.html
+2025-03-23 16:44:38,864 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 16:44:38,866 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/index.css
+2025-03-23 16:44:38,880 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:44:38,883 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:44:39,105 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:38,884 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:44:38,961 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:39,094 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:39,128 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:44:38,982 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:39,167 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 16:44:39,177 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:39,331 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/index.css
+2025-03-23 16:44:39,392 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:44:39,221 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:44:39,914 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /v3/api-docs/swagger-config
+2025-03-23 16:44:39,916 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:39,967 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /v3/api-docs/swagger-config
+2025-03-23 16:44:40,115 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /v3/api-docs
+2025-03-23 16:44:40,122 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:40,127 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /v3/api-docs
+2025-03-23 16:44:59,557 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing POST /api/v1/auth/token
+2025-03-23 16:44:59,559 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:44:59,562 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured POST /api/v1/auth/token
+2025-03-23 16:44:59,864 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-9] Failed to authenticate since password does not match stored value
+2025-03-23 16:45:08,461 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing POST /api/v1/auth/token
+2025-03-23 16:45:08,463 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:45:08,565 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured POST /api/v1/auth/token
+2025-03-23 16:45:08,861 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-1] Authenticated user
+2025-03-23 16:45:25,891 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /api/v1/auth/users
+2025-03-23 16:45:25,893 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:48:42,909 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 11952 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 16:48:43,205 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 16:48:54,559 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 16:48:55,205 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 525 ms. Found 1 JPA repository interfaces.
+2025-03-23 16:49:02,218 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 16:49:02,311 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 16:49:02,375 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 16:49:03,886 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 16:49:03,888 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 19607 ms
+2025-03-23 16:49:05,305 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 16:49:08,837 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 16:49:08,973 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 16:49:09,452 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 16:49:16,718 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 16:49:17,618 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 16:49:18,681 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 16:49:19,246 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 16:49:23,838 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 16:49:23,977 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 16:49:31,494 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 16:49:42,233 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 16:49:42,815 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@183e64a8, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7a553110, org.springframework.security.web.context.SecurityContextHolderFilter@68a7bc12, org.springframework.security.web.header.HeaderWriterFilter@519e14f6, org.springframework.security.web.authentication.logout.LogoutFilter@327ac23, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@18a538a0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@235b4aea, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@64ba5a71, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4b8466c2, org.springframework.security.web.session.SessionManagementFilter@11df0bc7, org.springframework.security.web.access.ExceptionTranslationFilter@2e07dc23, org.springframework.security.web.access.intercept.AuthorizationFilter@2bc21edd]
+2025-03-23 16:49:46,458 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 16:49:46,715 [INFO] spring.project.SpringBoot.Application [main] Started Application in 67.504 seconds (process running for 69.918)
+2025-03-23 16:53:23,978 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-3] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 16:53:24,043 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-3] Initializing Servlet 'dispatcherServlet'
+2025-03-23 16:53:24,057 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-3] Completed initialization in 3 ms
+2025-03-23 16:53:24,170 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/index.html
+2025-03-23 16:53:24,273 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:24,554 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/index.html
+2025-03-23 16:53:25,048 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/index.css
+2025-03-23 16:53:25,079 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:53:25,075 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 16:53:25,084 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:53:25,434 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:25,270 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:25,223 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:53:25,355 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:25,424 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:25,552 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 16:53:25,578 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:25,566 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/index.css
+2025-03-23 16:53:25,643 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 16:53:25,640 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 16:53:25,741 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 16:53:26,560 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /v3/api-docs/swagger-config
+2025-03-23 16:53:26,574 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:26,674 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /v3/api-docs/swagger-config
+2025-03-23 16:53:27,222 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /v3/api-docs
+2025-03-23 16:53:27,227 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:27,462 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /v3/api-docs
+2025-03-23 16:53:29,507 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-10] Init duration for springdoc-openapi is: 1821 ms
+2025-03-23 16:53:49,752 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing POST /api/v1/auth/token
+2025-03-23 16:53:49,776 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:53:49,852 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured POST /api/v1/auth/token
+2025-03-23 16:53:50,801 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-5] Authenticated user
+2025-03-23 16:54:19,898 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /api/v1/auth/users
+2025-03-23 16:54:19,906 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 16:58:57,180 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 6988 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 16:58:57,377 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 16:59:07,629 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 16:59:08,125 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 359 ms. Found 1 JPA repository interfaces.
+2025-03-23 16:59:15,989 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 16:59:16,178 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 16:59:16,180 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 16:59:18,637 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 16:59:18,640 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 20852 ms
+2025-03-23 16:59:19,803 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 16:59:22,028 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 16:59:22,132 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 16:59:22,251 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 16:59:32,795 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 16:59:33,325 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 16:59:34,489 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 16:59:35,638 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 16:59:43,816 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 16:59:43,872 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 16:59:50,744 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 17:00:04,632 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 17:00:05,221 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4b8466c2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2044f708, org.springframework.security.web.context.SecurityContextHolderFilter@235b4aea, org.springframework.security.web.header.HeaderWriterFilter@5da799, org.springframework.security.web.authentication.logout.LogoutFilter@6b61a4b0, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@183e64a8, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@64e680c5, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2286dfcd, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4bb4cc8c, org.springframework.security.web.session.SessionManagementFilter@6ccfce5a, org.springframework.security.web.access.ExceptionTranslationFilter@519e14f6, org.springframework.security.web.access.intercept.AuthorizationFilter@2862bac6]
+2025-03-23 17:00:08,365 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 17:00:08,435 [INFO] spring.project.SpringBoot.Application [main] Started Application in 74.428 seconds (process running for 77.852)
+2025-03-23 17:00:20,792 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 17:00:20,812 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Initializing Servlet 'dispatcherServlet'
+2025-03-23 17:00:20,847 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Completed initialization in 6 ms
+2025-03-23 17:00:20,988 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/index.html
+2025-03-23 17:00:21,057 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:00:21,170 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/index.html
+2025-03-23 17:00:21,647 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 17:00:21,674 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/index.css
+2025-03-23 17:00:21,681 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 17:00:21,963 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 17:00:21,914 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:00:21,884 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:00:22,001 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 17:00:22,081 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:00:22,089 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:00:22,160 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/index.css
+2025-03-23 17:00:22,195 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 17:00:22,224 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 17:00:22,227 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:00:22,296 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 17:00:22,662 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 17:00:23,405 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /v3/api-docs/swagger-config
+2025-03-23 17:00:23,412 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:00:23,457 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /v3/api-docs/swagger-config
+2025-03-23 17:00:23,767 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /v3/api-docs
+2025-03-23 17:00:23,861 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:00:23,926 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /v3/api-docs
+2025-03-23 17:00:25,828 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-9] Init duration for springdoc-openapi is: 1748 ms
+2025-03-23 17:01:14,378 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing POST /api/v1/auth/token
+2025-03-23 17:01:14,386 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 17:01:14,416 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured POST /api/v1/auth/token
+2025-03-23 17:01:15,689 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-5] Authenticated user
+2025-03-23 17:01:36,231 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /api/v1/auth/users
+2025-03-23 17:01:36,244 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 20:33:53,556 [WARN] com.zaxxer.hikari.pool.HikariPool [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h29s275ms436µs500ns).
+2025-03-23 21:58:46,445 [WARN] com.zaxxer.hikari.pool.HikariPool [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h24m58s749ms713µs700ns).
+2025-03-23 22:03:18,963 [WARN] javax.management.remote.misc [RMI TCP Connection(6)-127.0.0.1] The server has decided to close this client connection.
+2025-03-23 22:09:04,648 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 16752 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 22:09:04,808 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 22:09:19,224 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 22:09:20,037 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 665 ms. Found 1 JPA repository interfaces.
+2025-03-23 22:09:31,708 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 22:09:32,122 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 22:09:32,125 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 22:09:34,776 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 22:09:35,242 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 29583 ms
+2025-03-23 22:09:37,010 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 22:09:40,254 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 22:09:40,551 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 22:09:41,100 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 22:09:53,722 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 22:09:54,637 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 22:09:56,043 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 22:09:57,710 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 22:10:05,907 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 22:10:06,058 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 22:10:13,649 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 22:10:34,552 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 22:10:35,622 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@79392584, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@cf82c58, org.springframework.security.web.context.SecurityContextHolderFilter@6d2693f, org.springframework.security.web.header.HeaderWriterFilter@7d2ddbf3, org.springframework.security.web.authentication.logout.LogoutFilter@2bc52b08, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@453bbb9b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@361d169a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6d18401b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1407b93f, org.springframework.security.web.session.SessionManagementFilter@3f119b55, org.springframework.security.web.access.ExceptionTranslationFilter@376c5950, org.springframework.security.web.access.intercept.AuthorizationFilter@64ba5a71]
+2025-03-23 22:10:40,749 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 22:10:41,128 [INFO] spring.project.SpringBoot.Application [main] Started Application in 101.968 seconds (process running for 106.183)
+2025-03-23 22:11:28,370 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 22:11:28,630 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-2] Initializing Servlet 'dispatcherServlet'
+2025-03-23 22:11:28,834 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-2] Completed initialization in 12 ms
+2025-03-23 22:11:29,232 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /swagger-ui/index.html
+2025-03-23 22:11:29,425 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:29,550 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /swagger-ui/index.html
+2025-03-23 22:11:29,979 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 22:11:29,985 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:30,039 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 22:11:29,979 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/index.css
+2025-03-23 22:11:30,230 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:11:30,239 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:11:30,473 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:30,503 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:30,235 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:11:30,582 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:11:30,588 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:30,530 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/index.css
+2025-03-23 22:11:30,486 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:30,685 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:11:30,605 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:11:32,014 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /v3/api-docs/swagger-config
+2025-03-23 22:11:32,019 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:32,044 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /v3/api-docs/swagger-config
+2025-03-23 22:11:32,496 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /v3/api-docs
+2025-03-23 22:11:32,618 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:32,722 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /v3/api-docs
+2025-03-23 22:11:35,617 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-8] Init duration for springdoc-openapi is: 2761 ms
+2025-03-23 22:11:51,846 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing POST /api/v1/auth/token
+2025-03-23 22:11:51,862 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:11:51,902 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured POST /api/v1/auth/token
+2025-03-23 22:11:54,433 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-6] Authenticated user
+2025-03-23 22:12:15,643 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /api/v1/auth/users
+2025-03-23 22:12:15,643 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:13:31,569 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 15672 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 22:13:31,587 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 22:13:46,079 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 22:13:46,843 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 503 ms. Found 1 JPA repository interfaces.
+2025-03-23 22:13:56,159 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 22:13:56,429 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 22:13:56,762 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 22:13:58,860 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 22:14:00,215 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 27767 ms
+2025-03-23 22:14:03,423 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 22:14:07,999 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 22:14:08,147 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 22:14:08,367 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 22:14:18,249 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 22:14:20,506 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 22:14:22,474 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 22:14:23,903 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 22:14:33,257 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 22:14:33,426 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 22:14:46,961 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 22:15:13,313 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 22:15:14,315 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1609ed55, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5edd2170, org.springframework.security.web.context.SecurityContextHolderFilter@8e100e7, org.springframework.security.web.header.HeaderWriterFilter@2f307fcc, org.springframework.security.web.authentication.logout.LogoutFilter@6ccfce5a, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@eea69a9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6d3a56ea, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@79c4454, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@327ac23, org.springframework.security.web.session.SessionManagementFilter@33ef393a, org.springframework.security.web.access.ExceptionTranslationFilter@312e8eaf, org.springframework.security.web.access.intercept.AuthorizationFilter@6a577564]
+2025-03-23 22:15:22,852 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 22:15:23,065 [INFO] spring.project.SpringBoot.Application [main] Started Application in 115.984 seconds (process running for 119.191)
+2025-03-23 22:15:55,588 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 22:15:55,675 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-2] Initializing Servlet 'dispatcherServlet'
+2025-03-23 22:15:55,726 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-2] Completed initialization in 17 ms
+2025-03-23 22:15:55,832 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /swagger-ui/index.html
+2025-03-23 22:15:55,908 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:15:56,024 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /swagger-ui/index.html
+2025-03-23 22:15:58,854 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 22:15:58,905 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:15:58,973 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 22:15:59,076 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:15:59,076 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:15:58,997 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/index.css
+2025-03-23 22:15:59,090 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:15:59,095 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:15:59,268 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:15:59,126 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:15:59,303 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:15:59,281 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:15:59,497 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:15:59,426 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/index.css
+2025-03-23 22:15:59,534 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:16:00,893 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /v3/api-docs/swagger-config
+2025-03-23 22:16:00,898 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:16:00,910 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /v3/api-docs/swagger-config
+2025-03-23 22:16:01,263 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /v3/api-docs
+2025-03-23 22:16:01,267 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:16:01,363 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /v3/api-docs
+2025-03-23 22:16:03,633 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-10] Init duration for springdoc-openapi is: 2197 ms
+2025-03-23 22:16:43,172 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing POST /api/v1/auth/token
+2025-03-23 22:16:43,199 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:16:43,204 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured POST /api/v1/auth/token
+2025-03-23 22:16:44,711 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-5] Authenticated user
+2025-03-23 22:17:11,171 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /api/v1/auth/users
+2025-03-23 22:17:11,194 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:17:11,263 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /api/v1/auth/users
+2025-03-23 22:17:37,274 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing POST /api/v1/auth/token
+2025-03-23 22:17:37,274 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:17:37,295 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured POST /api/v1/auth/token
+2025-03-23 22:17:37,600 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-10] Authenticated user
+2025-03-23 22:18:05,937 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /api/v1/auth/users
+2025-03-23 22:18:05,940 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:05,957 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /api/v1/auth/users
+2025-03-23 22:18:10,814 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/index.html
+2025-03-23 22:18:10,814 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:10,832 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/index.html
+2025-03-23 22:18:12,155 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 22:18:12,169 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/index.css
+2025-03-23 22:18:12,200 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:12,187 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:18:12,176 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:18:12,186 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:18:20,944 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:12,160 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:20,964 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:18:20,944 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:20,944 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:20,944 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/index.css
+2025-03-23 22:18:20,981 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 22:18:21,250 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:18:21,376 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:18:22,546 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /v3/api-docs/swagger-config
+2025-03-23 22:18:22,563 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:22,563 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /v3/api-docs/swagger-config
+2025-03-23 22:18:22,761 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /v3/api-docs
+2025-03-23 22:18:22,800 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:22,875 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /v3/api-docs
+2025-03-23 22:18:36,194 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing POST /api/v1/auth/token
+2025-03-23 22:18:36,194 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:36,194 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured POST /api/v1/auth/token
+2025-03-23 22:18:36,695 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-6] Failed to authenticate since password does not match stored value
+2025-03-23 22:18:46,195 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing POST /api/v1/auth/token
+2025-03-23 22:18:46,195 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:18:46,277 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured POST /api/v1/auth/token
+2025-03-23 22:18:46,627 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-7] Authenticated user
+2025-03-23 22:19:05,563 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /api/v1/auth/users
+2025-03-23 22:19:05,565 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:19:05,569 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /api/v1/auth/users
+2025-03-23 22:21:47,607 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/index.html
+2025-03-23 22:21:47,766 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:21:47,843 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/index.html
+2025-03-23 22:21:48,416 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 22:21:48,426 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/index.css
+2025-03-23 22:21:48,421 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:21:48,451 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:21:48,470 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:21:48,458 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:21:48,480 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-10] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 22:21:48,488 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:21:48,452 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:21:48,575 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:21:48,548 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:21:48,722 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:21:48,855 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:21:48,722 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/index.css
+2025-03-23 22:21:48,900 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-9] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:21:49,643 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /v3/api-docs/swagger-config
+2025-03-23 22:21:49,650 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:21:49,673 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /v3/api-docs/swagger-config
+2025-03-23 22:21:49,855 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /v3/api-docs
+2025-03-23 22:21:49,860 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:21:49,889 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /v3/api-docs
+2025-03-23 22:22:23,959 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing POST /api/v1/auth/token
+2025-03-23 22:22:23,959 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:22:23,997 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured POST /api/v1/auth/token
+2025-03-23 22:22:24,276 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-6] Authenticated user
+2025-03-23 22:28:24,161 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 10708 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 22:28:24,440 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 22:28:41,890 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 22:28:42,805 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 694 ms. Found 1 JPA repository interfaces.
+2025-03-23 22:28:54,699 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 22:28:54,973 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 22:28:54,974 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 22:28:56,728 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 22:28:56,729 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 31310 ms
+2025-03-23 22:28:58,489 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 22:29:02,773 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 22:29:02,979 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 22:29:03,292 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 22:29:12,529 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 22:29:13,396 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 22:29:15,360 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 22:29:17,156 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 22:29:24,292 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 22:29:24,452 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 22:29:34,093 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 22:29:51,814 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 22:29:52,598 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7a553110, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4b8466c2, org.springframework.security.web.context.SecurityContextHolderFilter@14f03f2, org.springframework.security.web.header.HeaderWriterFilter@10ab976b, org.springframework.security.web.authentication.logout.LogoutFilter@32db94fb, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@70736b19, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@31f4fdc5, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@72b689f6, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2044f708, org.springframework.security.web.session.SessionManagementFilter@66c88fce, org.springframework.security.web.access.ExceptionTranslationFilter@7859fc7, org.springframework.security.web.access.intercept.AuthorizationFilter@3599b7e8]
+2025-03-23 22:29:55,991 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 22:29:56,176 [INFO] spring.project.SpringBoot.Application [main] Started Application in 97.419 seconds (process running for 102.299)
+2025-03-23 22:30:05,419 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 22:30:05,430 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Initializing Servlet 'dispatcherServlet'
+2025-03-23 22:30:05,446 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Completed initialization in 7 ms
+2025-03-23 22:30:05,564 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/index.html
+2025-03-23 22:30:05,615 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:05,785 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/index.html
+2025-03-23 22:30:09,093 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 22:30:09,114 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:09,157 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:30:09,303 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:09,238 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 22:30:09,152 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:30:09,365 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:30:09,285 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/index.css
+2025-03-23 22:30:09,296 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:30:09,407 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:09,736 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:30:09,680 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:09,788 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:30:09,654 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:09,862 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/index.css
+2025-03-23 22:30:10,841 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /v3/api-docs/swagger-config
+2025-03-23 22:30:10,848 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:10,923 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /v3/api-docs/swagger-config
+2025-03-23 22:30:11,095 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /v3/api-docs
+2025-03-23 22:30:11,100 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:11,116 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /v3/api-docs
+2025-03-23 22:30:13,335 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-8] Init duration for springdoc-openapi is: 2064 ms
+2025-03-23 22:30:38,461 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing POST /api/v1/auth/token
+2025-03-23 22:30:38,470 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:30:38,489 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured POST /api/v1/auth/token
+2025-03-23 22:30:40,082 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-7] Authenticated user
+2025-03-23 22:30:55,851 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /api/v1/auth/users
+2025-03-23 22:30:55,867 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:31:38,517 [INFO] spring.project.SpringBoot.Application [main] Starting Application using Java 17.0.12 with PID 17644 (F:\Java\SpringBoot\target\classes started by USER in F:\Java\SpringBoot)
+2025-03-23 22:31:38,542 [INFO] spring.project.SpringBoot.Application [main] No active profile set, falling back to 1 default profile: "default"
+2025-03-23 22:31:57,763 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-03-23 22:31:58,772 [INFO] org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 667 ms. Found 1 JPA repository interfaces.
+2025-03-23 22:32:10,909 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 9091 (http)
+2025-03-23 22:32:11,938 [INFO] org.apache.catalina.core.StandardService [main] Starting service [Tomcat]
+2025-03-23 22:32:12,275 [INFO] org.apache.catalina.core.StandardEngine [main] Starting Servlet engine: [Apache Tomcat/10.1.4]
+2025-03-23 22:32:15,730 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [main] Initializing Spring embedded WebApplicationContext
+2025-03-23 22:32:16,028 [INFO] org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 36463 ms
+2025-03-23 22:32:18,244 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2025-03-23 22:32:24,678 [INFO] com.zaxxer.hikari.pool.HikariPool [main] HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/blogdb user=ADMIN
+2025-03-23 22:32:25,253 [INFO] com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2025-03-23 22:32:25,724 [INFO] org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration [main] H2 console available at '/db-console'. Database available at 'jdbc:h2:file:./db/blogdb'
+2025-03-23 22:32:36,597 [INFO] org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-03-23 22:32:37,917 [INFO] org.hibernate.Version [main] HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-03-23 22:32:41,050 [WARN] org.hibernate.orm.deprecation [main] HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-03-23 22:32:44,208 [INFO] SQL dialect [main] HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-03-23 22:32:55,293 [INFO] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-03-23 22:32:55,613 [INFO] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-03-23 22:33:04,842 [WARN] org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration [main] spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-03-23 22:33:22,982 [INFO] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-03-23 22:33:24,519 [INFO] org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@70e07ef8, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@771b2b5b, org.springframework.security.web.context.SecurityContextHolderFilter@64ba5a71, org.springframework.security.web.header.HeaderWriterFilter@2bc52b08, org.springframework.security.web.authentication.logout.LogoutFilter@6a486afb, org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter@4bb4cc8c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2286dfcd, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@21dbd651, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1aa64998, org.springframework.security.web.session.SessionManagementFilter@31f4fdc5, org.springframework.security.web.access.ExceptionTranslationFilter@a15e3c1, org.springframework.security.web.access.intercept.AuthorizationFilter@2cbd855e]
+2025-03-23 22:33:27,992 [INFO] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 9091 (http) with context path ''
+2025-03-23 22:33:28,076 [INFO] spring.project.SpringBoot.Application [main] Started Application in 113.979 seconds (process running for 118.171)
+2025-03-23 22:33:35,596 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-9091-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-03-23 22:33:35,596 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Initializing Servlet 'dispatcherServlet'
+2025-03-23 22:33:35,596 [INFO] org.springframework.web.servlet.DispatcherServlet [http-nio-9091-exec-1] Completed initialization in 0 ms
+2025-03-23 22:33:35,744 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Securing GET /swagger-ui/index.html
+2025-03-23 22:33:35,829 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:33:35,979 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-1] Secured GET /swagger-ui/index.html
+2025-03-23 22:33:37,918 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Securing GET /swagger-ui/index.css
+2025-03-23 22:33:37,901 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Securing GET /swagger-ui/swagger-ui.css
+2025-03-23 22:33:38,153 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:33:38,237 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-2] Secured GET /swagger-ui/swagger-ui.css
+2025-03-23 22:33:38,084 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:33:38,304 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:33:38,323 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:33:38,358 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:33:38,292 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-3] Secured GET /swagger-ui/index.css
+2025-03-23 22:33:38,350 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Securing GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:33:38,371 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured GET /swagger-ui/swagger-ui-bundle.js
+2025-03-23 22:33:38,421 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:33:38,361 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:33:38,489 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-6] Secured GET /swagger-ui/swagger-initializer.js
+2025-03-23 22:33:38,551 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Secured GET /swagger-ui/swagger-ui-standalone-preset.js
+2025-03-23 22:33:39,269 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Securing GET /v3/api-docs/swagger-config
+2025-03-23 22:33:39,279 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:33:39,315 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-7] Secured GET /v3/api-docs/swagger-config
+2025-03-23 22:33:39,629 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Securing GET /v3/api-docs
+2025-03-23 22:33:39,684 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:33:39,778 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-8] Secured GET /v3/api-docs
+2025-03-23 22:33:41,881 [INFO] org.springdoc.api.AbstractOpenApiResource [http-nio-9091-exec-8] Init duration for springdoc-openapi is: 2002 ms
+2025-03-23 22:34:02,563 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Securing POST /api/v1/auth/token
+2025-03-23 22:34:02,580 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-4] Set SecurityContextHolder to anonymous SecurityContext
+2025-03-23 22:34:02,636 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-4] Secured POST /api/v1/auth/token
+2025-03-23 22:34:03,866 [DEBUG] org.springframework.security.authentication.dao.DaoAuthenticationProvider [http-nio-9091-exec-4] Authenticated user
+2025-03-23 22:34:23,169 [DEBUG] org.springframework.security.web.FilterChainProxy [http-nio-9091-exec-5] Securing GET /api/v1/auth/users
+2025-03-23 22:34:23,178 [DEBUG] org.springframework.security.web.authentication.AnonymousAuthenticationFilter [http-nio-9091-exec-5] Set SecurityContextHolder to anonymous SecurityContext
